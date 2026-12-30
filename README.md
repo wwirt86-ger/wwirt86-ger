@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+## Achievements
+
+[![Boot.dev AI Coding with OpenCode certificate](https://api.boot.dev/v1/static/certificate/210b9393-5018-4a35-b507-9c3e3b38f9f9)](https://www.boot.dev/certificates/210b9393-5018-4a35-b507-9c3e3b38f9f9)
+
 <!--
 **wwirt86-ger/wwirt86-ger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
